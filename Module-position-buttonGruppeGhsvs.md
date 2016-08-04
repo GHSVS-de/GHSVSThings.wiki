@@ -1,4 +1,4 @@
-`(Volli Schlothauer)`
+`(Autor: Volli Schlothauer)`
 
 Dient bspw. der Darstellung von Dropdown-Buttons, deren Inhalte (meist $list oder $items) von einem Modul kommen.
 
