@@ -2,7 +2,9 @@ Dient bspw. der Darstellung von Dropdown-Buttons
 - zum Wechseln der Kategorie.
 - ToDo: Zum Navigieren zu anderem Beitrag der selben Kategorie.
 
-Module an dieser Position werden gerendert via Plugin-JHtml:
+Ist keine im Template (index.php) befindliche Position
+
+Module mit dieser Position werden gerendert via Plugin-JHtml:
 ```
 $output = ...;
 $output .= JHtml::_('bs3ghsvs.rendermodules', 'buttonGruppeGhsvs');
@@ -11,11 +13,12 @@ echo echo '<div class="buttonGruppeGhsvs">' .$output. '</div>';;
 ```
 
 ## Bsp. eines Kategoriedropdowns
-### Erstelle Modul _Beiträge - Kategorien_
-Wähle Position _buttonGruppeGhsvs_
-Wähle ein Alternatives Layout _dropdown.php_, das als Templateoverride erstellt wird
+### Erstelle Modul _Beiträge - Kategorien_ (Joomla-Core)
+- Wähle Position _buttonGruppeGhsvs_
+- Wähle ein Alternatives Layout _dropdown.php_, das als Templateoverride erstellt wird
+
 ### Alternatives Layout _dropdown.php_
-**Muss nicht**, aber verwendet eines der im Template überschreibbaren Plugin-JLayouts.
+- **Muss nicht**, aber verwendet eines der im Template überschreibbaren Plugin-JLayouts.
 ```
 <?php
 /**
@@ -34,3 +37,7 @@ echo JHtml::_(
   );
 ?>
 ```
+
+### JLayout _ghsvs.dropdown_categories.php_
+Wie gehabt. Erzeugt HTML-Code eines BS3-Dropdowns aus den Datensätzen ($list) des Moduls.
+Ermöglicht weiterhin durch JText, die Übersetzung eines Sprachstrings im Modul-Titel (bspw. JCATEGORY) = Dropdownbeschriftung.
