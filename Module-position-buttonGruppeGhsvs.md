@@ -1,3 +1,5 @@
+`(Volli Schlothauer)`
+
 Dient bspw. der Darstellung von Dropdown-Buttons, deren Inhalte (meist $list oder $items) von einem Modul kommen.
 
 - zum Wechseln der Kategorie.
@@ -14,6 +16,9 @@ echo echo '<div class="buttonGruppeGhsvs">' .$output. '</div>';;
 ```
 
 ## Bsp. eines Kategoriedropdowns
+
+![](https://re-later.eu/images/GitHubWikBertmertGhsvsThingsi/04-08-_2016_23-44-33.jpg)
+
 ### Erstelle Modul _Beiträge - Kategorien_ (Joomla-Core)
 - Wähle Position _buttonGruppeGhsvs_
 - Wähle ein Alternatives Layout _dropdown.php_, das als Templateoverride erstellt wird
