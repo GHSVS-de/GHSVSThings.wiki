@@ -1,1 +1,1 @@
-Used many times also in template now! Be aware of complete module positions that are hidden for robots.
+Used many times in template index.php, too! Be aware of complete module positions that are hidden for robots.
