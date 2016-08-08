@@ -1,5 +1,7 @@
 `(Autor: Volli Schlothauer)`
 
+Beachte häufiger mal Ausschluss für Robots `if (!JFactory::getApplication()->client->robot)`: Nicht in den Plugin-Layouts, sondern besser Komponenten-Overrides (article/default.php usw.).
+
 Dient bspw. der Darstellung von Dropdown-Buttons, deren Inhalte (meist $list oder $items) von einem Modul kommen.
 
 - zum Wechseln der Kategorie.
