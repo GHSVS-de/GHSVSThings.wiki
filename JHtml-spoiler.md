@@ -2,6 +2,6 @@
 
 `public static function spoiler($text, $buttontext = 'Toggle', $in = false, $spoilerclass = null)`
 
-$in = false | 0 => opened.
+$in = false | 0 => closed.
 
-$in = true | 1 => closed.
+$in = true | 1 => opened.
