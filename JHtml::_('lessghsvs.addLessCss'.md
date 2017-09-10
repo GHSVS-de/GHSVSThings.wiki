@@ -8,6 +8,8 @@ JHtml::_('lessghsvs.addLessCss',
 );
 ```
 
+Requires $lessplugin = array('system', 'lessghsvs');
+
 Removes after compiling all CSS from imported LESS files if provided by option `'importBefore'`.
 
 Parameters:
