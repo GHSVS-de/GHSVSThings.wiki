@@ -1,11 +1,27 @@
+use Joomla\CMS\Extension\ExtensionHelper;
+
 use Joomla\CMS\Factory;
 
 use Joomla\CMS\Form\FormField;
+
+use Joomla\CMS\Installer\Installer;
 
 use Joomla\CMS\Language\Text;
 
 use Joomla\CMS\Layout\FileLayout;
 
+use Joomla\CMS\Log\Log;
+
 use Joomla\CMS\Plugin\PluginHelper;
+
+use Joomla\CMS\Table\Table;
+
+use Joomla\CMS\Uri\Uri;
+
+use Joomla\Database\UTF8MB4SupportInterface;
+
+use Joomla\Filesystem\File; oder (???) use Joomla\CMS\Filesystem\File;
+
+use Joomla\Filesystem\Folder; oder (???) use Joomla\CMS\Filesystem\Folder;
 
 use Joomla\Registry\Registry;
