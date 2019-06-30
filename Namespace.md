@@ -4,6 +4,8 @@ use Joomla\CMS\Factory;
 
 use Joomla\CMS\Form\FormField;
 
+use Joomla\CMS\HTML\HTMLHelper;
+
 use Joomla\CMS\Installer\Installer;
 
 use Joomla\CMS\Language\Text;
