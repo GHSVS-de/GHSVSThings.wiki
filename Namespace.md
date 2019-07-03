@@ -12,6 +12,8 @@ use Joomla\CMS\Language\Text;
 
 use Joomla\CMS\Layout\FileLayout;
 
+use Joomla\CMS\Layout\LayoutHelper;
+
 use Joomla\CMS\Log\Log;
 
 use Joomla\CMS\Plugin\PluginHelper;
