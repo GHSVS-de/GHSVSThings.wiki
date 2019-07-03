@@ -20,6 +20,8 @@ use Joomla\CMS\Log\Log;
 
 use Joomla\CMS\Plugin\PluginHelper;
 
+use Joomla\CMS\Router\Route;
+
 use Joomla\CMS\Table\Table;
 
 use Joomla\CMS\Uri\Uri;
