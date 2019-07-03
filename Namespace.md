@@ -1,3 +1,5 @@
+use Joomla\CMS\Component\ComponentHelper;
+
 use Joomla\CMS\Extension\ExtensionHelper;
 
 use Joomla\CMS\Factory;
@@ -28,8 +30,12 @@ use Joomla\CMS\Uri\Uri;
 
 use Joomla\Database\UTF8MB4SupportInterface;
 
+use Joomla\CMS\Date\Date;
+
 use Joomla\Filesystem\File; oder (???) use Joomla\CMS\Filesystem\File;
 
 use Joomla\Filesystem\Folder; oder (???) use Joomla\CMS\Filesystem\Folder;
 
 use Joomla\Registry\Registry;
+
+use Joomla\Utilities\ArrayHelper;
