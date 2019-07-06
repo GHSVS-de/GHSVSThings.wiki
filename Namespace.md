@@ -12,6 +12,8 @@ use Joomla\CMS\HTML\HTMLHelper;
 
 use Joomla\CMS\Installer\Installer;
 
+use Joomla\CMS\Language\Associations;
+
 use Joomla\CMS\Language\LanguageHelper;
 
 use Joomla\CMS\Language\Text;
