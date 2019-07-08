@@ -1,3 +1,5 @@
+use Joomla\CMS\Access\Access;
+
 use Joomla\CMS\Component\ComponentHelper;
 
 use Joomla\CMS\Extension\ExtensionHelper;
@@ -7,6 +9,8 @@ use Joomla\CMS\Factory;
 use Joomla\CMS\Form\FormField;
 
 use Joomla\CMS\Helper\ModuleHelper;
+
+use Joomla\CMS\Helper\UserGroupsHelper;
 
 use Joomla\CMS\HTML\HTMLHelper;
 
@@ -23,6 +27,8 @@ use Joomla\CMS\Layout\FileLayout;
 use Joomla\CMS\Layout\LayoutHelper;
 
 use Joomla\CMS\Log\Log;
+
+use Joomla\CMS\MVC\Model\AdminModel;
 
 use Joomla\CMS\Plugin\PluginHelper;
 
@@ -41,5 +47,7 @@ use Joomla\Filesystem\File; oder (???) use Joomla\CMS\Filesystem\File;
 use Joomla\Filesystem\Folder; oder (???) use Joomla\CMS\Filesystem\Folder;
 
 use Joomla\Registry\Registry;
+
+use Joomla\String\StringHelper;
 
 use Joomla\Utilities\ArrayHelper;
