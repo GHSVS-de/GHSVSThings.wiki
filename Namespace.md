@@ -38,6 +38,8 @@ use Joomla\CMS\Table\Table;
 
 use Joomla\CMS\Uri\Uri;
 
+use Joomla\Component\Templates\Administrator\Table\StyleTable;
+
 use Joomla\Database\UTF8MB4SupportInterface;
 
 use Joomla\CMS\Date\Date;
