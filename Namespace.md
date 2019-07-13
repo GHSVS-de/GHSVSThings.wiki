@@ -1,5 +1,7 @@
 use Joomla\CMS\Access\Access;
 
+use Joomla\CMS\Application\ApplicationHelper;
+
 use Joomla\CMS\Component\ComponentHelper;
 
 use Joomla\CMS\Extension\ExtensionHelper;
