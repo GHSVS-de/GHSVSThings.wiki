@@ -14,6 +14,8 @@ use Joomla\CMS\Filesystem\Folder;
 
 use Joomla\CMS\Filesystem\Path;
 
+use Joomla\CMS\Filter\OutputFilter;
+
 use Joomla\CMS\Form\FormField;
 
 use Joomla\CMS\Helper\ModuleHelper;
