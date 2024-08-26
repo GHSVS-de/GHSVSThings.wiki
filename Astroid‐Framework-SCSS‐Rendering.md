@@ -15,16 +15,20 @@ Array
 )
 ```
 - - Ermittelt damit bool `$isChild`
-- - Nur, wenn `TRUE`:
-- - - Ermittelt `$parentTemplateMediaPath` in `.../media/templates/site/PARENT/` sowie daraus `$parentTemplateMediaScssPath` in `.../media/templates/site/PARENT/scss/`
 
-- Ermittelt IMMER `$templatePath` in `/templates/`sowie `$templateScssPath` darin.
+## $parentTemplateMediaPath und $parentTemplateMediaScssPath
+Nur, wenn `$isChild` (ansonsten beide Variablen leer):
+
+`$parentTemplateMediaPath` =>  `.../media/templates/site/PARENTNAME/`
+`$parentTemplateMediaScssPath` => `.../media/templates/site/PARENTNAME/scss/`
+
+- Definiert `$templatePath` `JPATH_ROOT/templates/TEMPLATENAME`sowie `$templateScssPath` `JPATH_ROOT/templates/TEMPLATENAME/scss`.
 - Ermittelt IMMER `$templateMediaPath` des aktuellen Templates, egal, ob parent oder child. In `.../media/templates/site/TEMPLATENAME/`
 - Ermittelt IMMER `$templateMediaScssPath` des aktuellen Templates, egal, ob parent oder child. In `.../media/templates/site/TEMPLATENAME/scss`.
 
-- Initiiert Compile $scss.
+- Initiiert Compiler `$scss`.
 
-- Wenn ein Ordner `$templateMediaPath/scss` existiert, wird der als ImportPath definiert.
+- Wenn ein Ordner `$templateMediaPath/scss` existiert, wird der nun als ImportPath definiert.
 - Wenn NICHT, wird als ImportPath ohne weitere Prüfung `$templatePath/scss` definiert.
 
 - Definiert `$mediaPath` in `/media/astroid/assets`.
