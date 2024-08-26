@@ -5,19 +5,25 @@ ruft mit $path = Pfad und Name des gewünschten CSS-Files:
 - Logt 'Rendering Scss'
 - Holt $template-Objekt.
 - Leert Teilbereich des Cache.
-- Holt `Array` `$isChildTemplate`:
+
+## Boolean $isChild
+
+Holt `Array` `$isChildTemplate` via Helper-Methode:
 
 ```
 Array
 (
-    [isChild] =>
-    [parent] =>
+    [isChild] => Boolean
+    [parent] => String Pfad
 )
 ```
-- - Ermittelt damit bool `$isChild`
 
-## Optional $parentTemplateMediaPath und $parentTemplateMediaScssPath
+Ermittelt damit `$isChild`.
+
+## Optionale Pfade `$parentTemplateMediaPath` und `$parentTemplateMediaScssPath`
 Nur, wenn `$isChild` (ansonsten beide Variablen leer):
+
+Eine exist-Prüfung der Pfade findet hier noch nicht statt!
 
 `$parentTemplateMediaPath` =>  `.../media/templates/site/PARENTNAME/`
 
