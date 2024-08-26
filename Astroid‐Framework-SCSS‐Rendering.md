@@ -57,7 +57,7 @@ Ansonsten ungeprüft `JPATH_ROOT/templates/TEMPLATENAME/scss` (`$templateScssPat
 
 `$mediaPath` => `JPATH_ROOT/media/astroid/assets`. In diesem befindet sich _**u.a.**_ `vendor/bootstrap/scss`, was aber auch überschrieben werden kann.
 
-## Pfad `$bootstrapPath`
+## Pfad `$bootstrapPath` und @import functions.scss
 
 Für Laden `bootstrap.scss` bzw. zuerst `functions.scss`.
 
