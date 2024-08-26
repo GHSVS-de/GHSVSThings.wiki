@@ -1,10 +1,13 @@
 # libraries\astroid\framework\library\astroid\Document.php::astroidCSS()
 ruft mit $path = Pfad und Name des gewünschten CSS-Files:
+
 # libraries\astroid\framework\library\astroid\Document.php::renderScss($path)
 - Erhöht memory_limit
 - Logt 'Rendering Scss'
 - Holt $template-Objekt.
 - Leert Teilbereich des Cache.
+
+**HINT: Auch, wenn ich unten teils absolute Pfade oder verkürzte angebe, sind die im Code zumeist RELATIVE Würmer!**
 
 ## Boolean $isChild
 
@@ -18,27 +21,43 @@ Array
 )
 ```
 
-Ermittelt damit `$isChild`.
+Definiert damit `$isChild`.
 
 ## Optionale Pfade `$parentTemplateMediaPath` und `$parentTemplateMediaScssPath`
-Nur, wenn `$isChild` (ansonsten beide Variablen leer):
+
+**Nur, wenn `$isChild` TRUE** (ansonsten beide Variablen leer):
 
 Eine exist-Prüfung der Pfade findet hier noch nicht statt!
 
-`$parentTemplateMediaPath` =>  `.../media/templates/site/PARENTNAME/`
+`$parentTemplateMediaPath` =>  `JPATH_ROOT/media/templates/site/PARENTNAME/`
 
-`$parentTemplateMediaScssPath` => `.../media/templates/site/PARENTNAME/scss/`
+`$parentTemplateMediaScssPath` => `JPATH_ROOT/media/templates/site/PARENTNAME/scss/`
 
-- Definiert `$templatePath` `JPATH_ROOT/templates/TEMPLATENAME`sowie `$templateScssPath` `JPATH_ROOT/templates/TEMPLATENAME/scss`.
-- Ermittelt IMMER `$templateMediaPath` des aktuellen Templates, egal, ob parent oder child. In `.../media/templates/site/TEMPLATENAME/`
-- Ermittelt IMMER `$templateMediaScssPath` des aktuellen Templates, egal, ob parent oder child. In `.../media/templates/site/TEMPLATENAME/scss`.
+## PFADE `$templatePath`, `$templateScssPath` und `$templateMediaPath`, `$templateMediaScssPath`
 
-- Initiiert Compiler `$scss`.
+Egal, ob Child oder nicht. Halt das aktuelle Template.
 
-- Wenn ein Ordner `$templateMediaPath/scss` existiert, wird der nun als ImportPath definiert.
-- Wenn NICHT, wird als ImportPath ohne weitere Prüfung `$templatePath/scss` definiert.
+Eine exist-Prüfung der Pfade findet hier noch nicht statt!
 
-- Definiert `$mediaPath` in `/media/astroid/assets`.
+`$templatePath` => `JPATH_ROOT/templates/TEMPLATENAME`
+
+`$templateScssPath` => `JPATH_ROOT/templates/TEMPLATENAME/scss`.
+
+`$templateMediaPath` => `JPATH_ROOT/media/templates/site/TEMPLATENAME/`
+
+`$templateMediaScssPath` => `JPATH_ROOT/media/templates/site/TEMPLATENAME/scss`
+
+## Initiiert Compiler `$scss`.
+
+## $scss->setImportPaths() und zugleich Pfad $mediaPath
+
+Falls `JPATH_ROOT/media/templates/site/TEMPLATENAME/scss` (`$templateMediaScssPath`) exist, dann den importen.
+
+Ansonsten ungeprüft `JPATH_ROOT/templates/TEMPLATENAME/scss` (`$templateScssPath`) importen.
+
+`$mediaPath` => `JPATH_ROOT/media/astroid/assets`.
+
+
 - Definiert $bootstrapPath in diesem `$mediaPath` als `/media/astroid/assets/vendor/bootstrap/scss/`.
 - Oder überschreibt `$bootstrapPath` als `vendor/bootstrap` FALLS ein Pfad `$templateMediaScssPath . '/vendor/bootstrap'` ODER `$templateScssPath . '/vendor/bootstrap'` existiert.
 - Wenn letzteres NICHT und es sich um ein Child handelt UND ein `$parentTemplateMediaScssPath . '/vendor/bootstrap'` existiert, dann den (`$parentTemplateMediaScssPath . '/vendor/bootstrap'`):
