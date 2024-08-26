@@ -57,10 +57,15 @@ Ansonsten ungeprüft `JPATH_ROOT/templates/TEMPLATENAME/scss` (`$templateScssPat
 
 `$mediaPath` => `JPATH_ROOT/media/astroid/assets`. In diesem befindet sich _**u.a.**_ `vendor/bootstrap/scss`, was aber auch überschrieben werden kann.
 
+## Pfad `$bootstrapPath`
 
-- Definiert $bootstrapPath in diesem `$mediaPath` als `/media/astroid/assets/vendor/bootstrap/scss/`.
-- Oder überschreibt `$bootstrapPath` als `vendor/bootstrap` FALLS ein Pfad `$templateMediaScssPath . '/vendor/bootstrap'` ODER `$templateScssPath . '/vendor/bootstrap'` existiert.
-- Wenn letzteres NICHT und es sich um ein Child handelt UND ein `$parentTemplateMediaScssPath . '/vendor/bootstrap'` existiert, dann den (`$parentTemplateMediaScssPath . '/vendor/bootstrap'`):
+Für Laden `bootstrap.scss` bzw. zuerst `functions.scss`.
+
+Vordefiniert: $bootstrapPath => `JPATH_ROOT/media/astroid/assets/vendor/bootstrap/scss/`
+
+Oder wird mit `vendor/bootstrap` überschrieben, falls entweder Ordner `JPATH_ROOT/media/templates/site/TEMPLATENAME/scss/vendor/bootstrap` (also in `$templateMediaScssPath`) oder `JPATH_ROOT/templates/TEMPLATENAME/scss/vendor/bootstrap` (also in `$templateScssPath`) existiert.
+
+Wenn letzteres NICHT und es sich aber um ein Child handelt UND ein `$parentTemplateMediaScssPath . '/vendor/bootstrap'` existiert, dann den (`$parentTemplateMediaScssPath . '/vendor/bootstrap'`):
 
 - Importiert dann IMMER `$bootstrapPath . '/functions`. Prüft das dann auch später noch mehrfach und lädt ggf. dann nach (aber immer als erstes).
 
