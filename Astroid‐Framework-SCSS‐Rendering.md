@@ -16,10 +16,11 @@ Array
 ```
 - - Ermittelt damit bool `$isChild`
 
-## $parentTemplateMediaPath und $parentTemplateMediaScssPath
+## Optional $parentTemplateMediaPath und $parentTemplateMediaScssPath
 Nur, wenn `$isChild` (ansonsten beide Variablen leer):
 
 `$parentTemplateMediaPath` =>  `.../media/templates/site/PARENTNAME/`
+
 `$parentTemplateMediaScssPath` => `.../media/templates/site/PARENTNAME/scss/`
 
 - Definiert `$templatePath` `JPATH_ROOT/templates/TEMPLATENAME`sowie `$templateScssPath` `JPATH_ROOT/templates/TEMPLATENAME/scss`.
