@@ -55,7 +55,7 @@ Falls `JPATH_ROOT/media/templates/site/TEMPLATENAME/scss` (`$templateMediaScssPa
 
 Ansonsten ungeprüft `JPATH_ROOT/templates/TEMPLATENAME/scss` (`$templateScssPath`) importen.
 
-`$mediaPath` => `JPATH_ROOT/media/astroid/assets`.
+`$mediaPath` => `JPATH_ROOT/media/astroid/assets`. In diesem befindet sich _**u.a.**_ `vendor/bootstrap/scss`, was aber auch überschrieben werden kann.
 
 
 - Definiert $bootstrapPath in diesem `$mediaPath` als `/media/astroid/assets/vendor/bootstrap/scss/`.
