@@ -2,8 +2,13 @@ Modul Override von mod_custom, das 1 zufälliges Modul anzeigt; aus einer Gruppe
 
 - Denke dir eine noch nicht existierende Fantasie-Modulposition aus, die keine Unterstriche und Bindestriche enthält. Z.B. `tralala`.
 - Lege ein paar Module an, die unter `Position` diese Fantasie-Modulposition, also `tralala`, erhalten. Ich nenne diese Module "Kind-Module".
-- Nun brauchen wir noch ein "Mutter-Modul", das den Code enthalten wird, der eines der Kindmodule zufällig auswählt und anzeigt. Ich nehme ein Modul vom Typ `Eigenes Modul` und erstelle erst mal einen Override (ein eigenes Layout).
-  - Lege im Ordner deines Templates folgende, neue Datei an (= einen Override). `html/mod_custom/posTralala.php`. Nach dem `pos` im Namen folgt also unsere Fantasie-Modulposition `tralala`.
+- Nun brauchen wir noch ein "Mutter-Modul", das den Code enthalten wird, der eines der Kindmodule zufällig auswählt und anzeigt. Ich nehme ein Modul vom Typ `Eigenes Modul` und erstelle zuerst mal einen Override (ein eigenes Layout).
+  - Lege dafür im Ordner deines Templates folgende, neue Datei an (= einen Override). `html/mod_custom/posTralala.php`. Nach dem `pos` im DateiNamen folgt also unsere Fantasie-Modulposition `tralala`.
   - Kopiere in diese neue Datei den Code von https://github.com/GHSVS-de/GHSVSThings/blob/master/relaterquatch/mod_custom-random/posTralala.php
-  - Lege ain Modul vom Typ `Eigenes Modul` an.
+  - Prüfe, dass in Zeile 21 https://github.com/GHSVS-de/GHSVSThings/blob/master/relaterquatch/mod_custom-random/posTralala.php#L21 deine Fantasie-Modulposition, also `tralala`, eingetragen ist.
+  - Lege ain Modul vom Typ `Eigenes Modul` an. Also das Muttermodul.
+  - Wähle im Feld `Layout` dein neues Override `posTralala` aus.
+  - Vergiss nicht, dem Muttermodul eine Position des Templates auszuwählen. Also nicht `tralala`!!
+
+Weitere so Wundermodule indem du in obiger Anleitung das `tralala` überall durch eine andere Fantasie-Modulposition ersetzt.
 
