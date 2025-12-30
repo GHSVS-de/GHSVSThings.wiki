@@ -7,6 +7,7 @@ Modul Override von mod_custom, das 1 zufälliges Modul anzeigt; aus einer Gruppe
   - Kopiere in diese neue Datei den Code von https://github.com/GHSVS-de/GHSVSThings/blob/master/relaterquatch/mod_custom-random/posTralala.php
   - Prüfe, dass in Zeile 21 https://github.com/GHSVS-de/GHSVSThings/blob/master/relaterquatch/mod_custom-random/posTralala.php#L21 deine Fantasie-Modulposition, also `tralala`, eingetragen ist.
   - Lege ain Modul vom Typ `Eigenes Modul` an. Also das Muttermodul.
+  - Im Editor vielleicht nur "Ich bin das Muttermodul für Position "tralala"". Wenn der Text angezeigt wird, musst noch mal alle Schritte prüfen.
   - Wähle im Feld `Layout` dein neues Override `posTralala` aus.
   - Vergiss nicht, dem Muttermodul eine Position des Templates auszuwählen. Also nicht `tralala`!!
 
