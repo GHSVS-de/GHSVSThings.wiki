@@ -11,5 +11,5 @@ Modul Override von mod_custom, das 1 zufälliges Modul anzeigt; aus einer Gruppe
   - Wähle im Feld `Layout` dein neues Override `posTralala` aus.
   - Vergiss nicht, dem Muttermodul eine Position des Templates auszuwählen. Also nicht `tralala`!!
 
-Weitere so Wundermodule indem du in obiger Anleitung das `tralala` überall durch eine andere Fantasie-Modulposition ersetzt.
+Weitere so Wunder-Mutter-Kinder-Module indem du in obiger Anleitung das `tralala` überall durch eine andere Fantasie-Modulposition ersetzt.
 
