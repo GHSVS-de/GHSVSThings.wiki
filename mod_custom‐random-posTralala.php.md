@@ -10,6 +10,8 @@ Modul Override von mod_custom, das 1 zufälliges Modul anzeigt; aus einer Gruppe
   - Im Editor vielleicht nur "Ich bin das Muttermodul für Position "tralala"". Wenn der Text angezeigt wird, musst noch mal alle Schritte prüfen.
   - Wähle im Feld `Layout` dein neues Override `posTralala` aus.
   - Vergiss nicht, dem Muttermodul eine Position des Templates auszuwählen. Also nicht `tralala`!!
+  
+Man sollte das Caching in den Module-Einstellungen deaktivieren, habe ich noch als Input bekommen, sonst wechseln die nicht jedes mal durch. Ich denke mal, gemeint war das Muttermodul.
 
 Weitere so Wunder-Mutter-Kinder-Module indem du in obiger Anleitung das `tralala` überall durch eine andere Fantasie-Modulposition ersetzt.
 
